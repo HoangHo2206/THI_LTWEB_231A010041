@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Game đoán số 1-100</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <div class="card" role="main" aria-labelledby="title">
+        <h1 id="title">Game đoán số (1 - 100)</h1>
+        <p class="small">Nhập số từ 1 đến 100. Hệ thống sẽ cho biết quá cao, quá thấp hoặc đúng.</p>
+
+        <div class="controls">
+            <input id="guessInput" type="text" inputmode="numeric" placeholder="Nhập số (1-100)">
+            <button id="guessBtn">Đoán</button>
+            <button id="resetBtn" class="secondary">Reset</button>
+        </div>
+
+        <div id="msg" class="message"></div>
+        <div id="error" class="message error"></div>
+        <div class="meta">Số lần thử: <span id="tries">0</span></div>
+    </div>
+
+    <!-- confetti -->
+    <div id="confetti" class="confetti"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
